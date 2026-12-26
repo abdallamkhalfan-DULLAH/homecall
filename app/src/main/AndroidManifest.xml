@@ -10,8 +10,8 @@
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <uses-feature android:name="android.software.leanback" android:required="false" />
 
-    <application android:label="Home Call" android:icon="@android:drawable/ic_btn_speak_now"
-        android:banner="@android:drawable/ic_btn_speak_now">
+    <application android:label="Home Call" android:icon="@drawable/icon"
+        android:banner="@drawable/icon">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
